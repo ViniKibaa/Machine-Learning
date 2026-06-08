@@ -115,5 +115,3 @@ Rodrigo Alessandro / 01709189
 Paulo Henrique / 01723402
 Rafael Kauã / 01709417
 Bruno cauã / 01709543
-
-Nome do Grupo: ______________________________________
