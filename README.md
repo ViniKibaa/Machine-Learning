@@ -59,7 +59,7 @@ Público equilibrado com interesse em:
 
 ## 📂 Estrutura do Projeto
 
-
+```text
 clustering-ML/
 │
 ├── App.py
@@ -69,6 +69,8 @@ clustering-ML/
 ├── novas_entradas.csv
 ├── requirements.txt
 └── README.md
+```
+
 ## ⚙️ Instalação
 
 Clone o repositório:
